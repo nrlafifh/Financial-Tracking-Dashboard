@@ -1,19 +1,23 @@
 # Financial-Tracking-Dashboard
-**Project Overview** Developed an interactive Personal Finance Dashboard using Microsoft Excel to track and analyze income, expenses, savings, investments, and net worth. Transformed financial transaction data into visual reports to provide a clear overview of financial activities and progress.
+**Project Overview:** 
+Developed an interactive Personal Finance Dashboard using Microsoft Excel to track and analyze income, expenses, savings, investments, and net worth. Transformed financial transaction data into visual reports to provide a clear overview of financial activities and progress.
 
 **Key Features & Analysis**
-- Financial KPIs: Monitored total income, expenses, savings, investments, and net worth.
+- Financial KPIs: Monitored total income, expenses, savings, investments and net worth.
 - Income vs. Expenses: Compared monthly income and expenditure to identify financial trends.
-- Expense Breakdown: Analyzed spending distribution across categories such as housing, food, transportation, and utilities.
+- Expense Breakdown: Analyzed spending distribution across categories such as housing, food, transportation and utilities.
 - Top Expenses: Identified major spending categories to understand expenditure patterns.
 - Investment Allocation: Visualized investment distribution across different asset categories.
 - Savings Rate: Tracked savings performance against a predefined target.
-- Financial Goals: Monitored progress towards goals, including emergency funds, vacation savings, car purchases, and retirement funds.
+- Financial Goals: Monitored progress towards goals, including emergency funds, vacation savings, car purchases and retirement funds.
 - Interactive Filters: Implemented Year and Month slicers for dynamic financial reporting.
 
-**Project Outcome** Created a centralized financial tracking dashboard with interactive filters, KPI indicators, expense breakdowns, investment allocation, and financial goal tracking, enabling users to monitor spending patterns, evaluate savings progress, and make informed financial decisions.
+**Skills & Tools:**
+Microsoft Excel, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Interactive Slicers, KPI Tracking, Financial Data Analysis, Data Visualization, Dashboard Development
 
-**Skills & Tools:** Microsoft Excel, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Interactive Slicers, KPI Tracking, Financial Data Analysis, Data Visualization, Dashboard Development
+**Project Outcome:** 
+Created a centralized financial tracking dashboard with interactive filters, KPI indicators, expense breakdowns, investment allocation, and financial goal tracking, enabling users to monitor spending patterns, evaluate savings progress, and make informed financial decisions.
+
 
 [click here to go to dashboard](XYZ_Electronics_Sales_Dashboard.xlsx)
 
