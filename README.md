@@ -14,3 +14,7 @@
 **Project Outcome** Created a centralized financial tracking dashboard with interactive filters, KPI indicators, expense breakdowns, investment allocation, and financial goal tracking, enabling users to monitor spending patterns, evaluate savings progress, and make informed financial decisions.
 
 **Skills & Tools:** Microsoft Excel, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Interactive Slicers, KPI Tracking, Financial Data Analysis, Data Visualization, Dashboard Development
+
+[click here to go to dashboard](XYZ_Electronics_Sales_Dashboard.xlsx)
+
+![Dashboard Preview](xyz-electronic-sales-dashboard.png)
