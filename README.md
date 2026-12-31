@@ -1,6 +1,6 @@
 # Financial-Tracking-Dashboard
 **Project Overview:** 
-Developed an interactive Personal Finance Dashboard using Microsoft Excel to track and analyze income, expenses, savings, investments, and net worth. Transformed financial transaction data into visual reports to provide a clear overview of financial activities and progress.
+Built an interactive Personal Finance Dashboard in Microsoft Excel, turning raw financial data into a clear and insightful financial overview. It brings together income, expenses, savings, investments and financial goals, allowing users to monitor spending habits, track financial progress and gain better visibility into their overall financial health.
 
 **Key Features & Analysis**
 - Financial KPIs: Monitored total income, expenses, savings, investments and net worth.
