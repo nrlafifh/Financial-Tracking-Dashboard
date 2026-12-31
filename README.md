@@ -21,4 +21,4 @@ Created a centralized financial tracking dashboard with interactive filters, KPI
 
 [click here to go to dashboard](Financial-Tracking-Dashboard.xlsm)
 
-![Dashboard Preview](xyz-electronic-sales-dashboard.png)
+![Dashboard Preview](financial-dashboard.png)
