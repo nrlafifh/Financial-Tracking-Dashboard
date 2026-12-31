@@ -13,7 +13,7 @@ Built an interactive Finance Dashboard in Microsoft Excel, turning raw financial
 - Interactive Filters: Implemented Year and Month slicers for dynamic financial reporting.
 
 **Skills & Tools:**
-Microsoft Excel, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Interactive Slicers, KPI Tracking, Financial Data Analysis, Data Visualization, Dashboard Development
+Microsoft Excel, Macros, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Interactive Slicers, KPI Tracking, Financial Data Analysis, Data Visualization, Dashboard Development
 
 **Project Outcome:** 
 Created a centralized financial tracking dashboard with interactive filters, KPI indicators, expense breakdowns, investment allocation and financial goal tracking, enabling users to monitor spending patterns, evaluate savings progress and make informed financial decisions.
