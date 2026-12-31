@@ -19,6 +19,6 @@ Microsoft Excel, Data Cleaning & Preparation, Pivot Tables & Pivot Charts, Inter
 Created a centralized financial tracking dashboard with interactive filters, KPI indicators, expense breakdowns, investment allocation and financial goal tracking, enabling users to monitor spending patterns, evaluate savings progress and make informed financial decisions.
 
 
-[click here to go to dashboard](XYZ_Electronics_Sales_Dashboard.xlsx)
+[click here to go to dashboard](Financial-Tracking-Dashboard.xlsm)
 
 ![Dashboard Preview](xyz-electronic-sales-dashboard.png)
